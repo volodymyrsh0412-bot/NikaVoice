@@ -1,0 +1,32 @@
+<resources>
+    <string name="start_main">ПОЧАТИ</string>
+    <string name="error_download">Помилка завантаження</string>
+    <string name="dialog_StarOnGitHub">Вам подобається ця програма? Поставте зірку на GitHub.</string>
+    <string name="dialog_Later_button">Пізніше</string>
+    <string name="play">Відтворити</string>
+    <string name="stop">Стоп</string>
+    <string name="speed">Швидкість</string>
+    <string name="speaker_id">Номер диктора:</string>
+    <string name="language_id">Мова </string>
+    <string name="input">Текст для озвучення</string>
+    <string name="download_language">Завантажити мову</string>
+    <string name="test_languages">Спробувати моделі</string>
+    <string name="add_language">Додати мову</string>
+    <string name="delete_language">Видалити мову</string>
+    <string name="piper_models">Моделі Piper</string>
+    <string name="coqui_models">Моделі Coqui</string>
+    <string name="apply_system_speed">Брати швидкість і висоту з налаштувань системи, коли це системний синтезатор</string>
+    <string name="volume">Гучність</string>
+    <string name="one_model_per_language">Лише одна модель на мову!</string>
+    <string name="strip_ssml">Прибирати теги SSML (бета)</string>
+    <string name="install_from_sd">Встановити модель Piper з пам’яті телефона</string>
+    <string name="enter_language_code">3-літерний код мови ISO 639-2</string>
+    <string name="enter_model_name">Введіть назву моделі</string>
+    <string name="select_model_file">Виберіть файл model.onnx</string>
+    <string name="select_tokens_file">Виберіть файл tokens.txt</string>
+    <string name="cancel">Скасувати</string>
+    <string name="language_code_error">Неправильний код мови. Введіть 3 літери.</string>
+    <string name="language_already_installed">Мова вже встановлена</string>
+    <string name="error_copying_files">Помилка копіювання файлів</string>
+    <string name="preload_model">Завантажувати модель у пам’ять після ввімкнення телефона</string>
+</resources>
